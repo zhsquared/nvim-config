@@ -7,4 +7,4 @@
 | Update the language servers and tools | Space c m, then U | `:Mason` |
 
 - An extra is saved in `lazyvim.json` and a plugin update in `lazy-lock.json`; each change goes in a pull request.
-- **herdr-nvim:** run its installer again ([install.md](install.md), step 2). NeoVims already running keep their version until their tab's pair is reopened.
+- **NeoVim itself:** a newer release goes in its own `~/.local/opt/nvim-<version>/`, and the `~/.local/bin/nvim` link moves to it ([install.md](install.md), step 3).
