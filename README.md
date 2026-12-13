@@ -12,7 +12,7 @@ A NeoVim config built on [LazyVim](https://www.lazyvim.org/), used inside the [H
 
 - LazyVim's [starter](https://github.com/LazyVim/starter) as it comes, plus:
   - the Python and C++ extras, in `lazyvim.json` (where `:LazyExtras` keeps them);
-  - basedpyright as Python's language server, in `lua/config/options.lua`;
+  - basedpyright as Python's language server (`lua/config/options.lua`), in its "standard" mode (`lua/plugins/lsp.lua`);
   - PDFs opened in Herdr's PDF viewer ([herdr-pdf](https://github.com/zhsquared/herdr-pdf)), in `lua/config/autocmds.lua`.
 - `lazy-lock.json`: the commit of every plugin, so each machine runs the same ones.
 
