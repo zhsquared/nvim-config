@@ -1,4 +1,19 @@
-# 💤 LazyVim
+# nvim-config
 
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+A NeoVim config built on [LazyVim](https://www.lazyvim.org/), used inside the [Herdr](https://herdr.dev) desktop app: a click on a text file in Herdr's Files panel opens it in the tab's NeoVim, through [herdr-pdf](https://github.com/zhsquared/herdr-pdf)'s Files panel.
+
+| Doc | What it covers |
+|---|---|
+| [docs/install.md](docs/install.md) | Installing NeoVim, this config and the Files panel |
+| [docs/use.md](docs/use.md) | Opening files from Herdr, code features, PDFs and Markdown |
+| [docs/update.md](docs/update.md) | Adding a language, updating plugins and servers |
+
+## What's in it
+
+- LazyVim's [starter](https://github.com/LazyVim/starter) as it comes, plus:
+  - the Python and C++ extras, in `lazyvim.json` (where `:LazyExtras` keeps them);
+  - basedpyright as Python's language server (`lua/config/options.lua`), in its "standard" mode (`lua/plugins/lsp.lua`);
+  - in a Herdr terminal, PDFs opened in NeoVim go to Herdr's PDF viewer ([herdr-pdf](https://github.com/zhsquared/herdr-pdf)), in `lua/config/autocmds.lua`.
+- `lazy-lock.json`: the commit of every plugin, so each machine runs the same ones.
+
+License: Apache-2.0, as LazyVim's starter.
