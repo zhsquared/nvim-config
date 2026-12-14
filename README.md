@@ -14,7 +14,8 @@ A NeoVim config built on [LazyVim](https://www.lazyvim.org/), used inside the [H
   - the Python and C++ extras, in `lazyvim.json` (where `:LazyExtras` keeps them);
   - basedpyright as Python's language server (`lua/config/options.lua`), in its "standard" mode (`lua/plugins/lsp.lua`);
   - in a Herdr terminal, PDFs opened in NeoVim go to Herdr's PDF viewer ([herdr-pdf](https://github.com/zhsquared/herdr-pdf)), in `lua/config/autocmds.lua`;
-  - todo-app's Tasks view of the `TODO.md` lists, where todo-app's install linked it, on Space T (`lua/plugins/todo.lua`).
+  - todo-app's Tasks view of the `TODO.md` lists, where todo-app's install linked it, on Space T (`lua/plugins/todo.lua`);
+  - no animated scrolling, which the Herdr app's terminal lags on (`lua/plugins/ui.lua`).
 - `lazy-lock.json`: the commit of every plugin, so each machine runs the same ones.
 
 License: Apache-2.0, as LazyVim's starter.
