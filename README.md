@@ -11,7 +11,7 @@ A NeoVim config built on [LazyVim](https://www.lazyvim.org/), used inside the [H
 ## What's in it
 
 - LazyVim's [starter](https://github.com/LazyVim/starter) as it comes, plus:
-  - the Python and C++ extras, in `lazyvim.json` (where `:LazyExtras` keeps them);
+  - the Python, C++ and CMake extras, and debugging (`dap.core`), in `lazyvim.json` (where `:LazyExtras` keeps them);
   - basedpyright as Python's language server (`lua/config/options.lua`), in its "standard" mode (`lua/plugins/lsp.lua`);
   - in a Herdr terminal, PDFs opened in NeoVim go to Herdr's PDF viewer ([herdr-pdf](https://github.com/zhsquared/herdr-pdf)), in `lua/config/autocmds.lua`;
   - todo-app's Tasks view of the `TODO.md` lists, where todo-app's install linked it, on Space T (`lua/plugins/todo.lua`);
