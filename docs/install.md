@@ -27,5 +27,6 @@ On Linux (x86-64).
 4. **Herdr's Files panel,** so a click opens a file in NeoVim: [herdr-pdf](https://github.com/zhsquared/herdr-pdf)'s install (`npm run install-herdr` in its clone, with the Herdr app open).
 
 5. **Plugins, language servers and parsers:** open a Python or C++ file, from the Files panel or with `nvim <file>`. LazyVim installs its plugins, Mason the language servers and tools, and nvim-treesitter builds its parsers with gcc. Space c m (`:Mason`) shows Mason's progress. When it's done, `:checkhealth` lists anything missing.
+6. **The Tasks view** of the `TODO.md` lists, optional: todo-app's install (`npm run install-nvim -- --root <vault>` in its clone) links it to `~/.local/share/todo-app/nvim`, where `lua/plugins/todo.lua` loads it. Without that link, the spec is skipped.
 
 Needed on the machine: git, curl, tar, unzip, gcc, Python 3 with venv (Mason's Python packages) and Node with npm (Mason's npm packages).
