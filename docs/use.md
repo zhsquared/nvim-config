@@ -43,6 +43,7 @@ The `TODO.md` lists in a sidebar left of the editor, from todo-app, where its in
 | Open the Tasks view for NeoVim's folder, or close it | Space T (Shift+T) | `:lua require("todo").toggle()` |
 | Open it for a folder | | `:TodoTasks <folder>` |
 | Open a folder, or a task's `TODO.md` at its line | Enter or a double-click | |
+| Check a task off, or reopen it | `x`, or a click on its mark | |
 | The sorted list, every list, completed tasks | `v`, `a`, `h` | |
 | Filter, preview the file, read the lists again, close | `/`, `P`, `R`, `q` | |
 
