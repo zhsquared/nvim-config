@@ -36,6 +36,33 @@ Each Herdr tab has its own NeoVim. Closing its pane or the tab ends it, so save 
 - **C++** needs a `compile_commands.json` at the project root to know the build flags. CMake writes one with `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON`.
 - **Python:** basedpyright checks types (its "standard" mode), Ruff lints and formats.
 
+## Debugging (Python, C and C++)
+
+| To | Key | Command |
+|---|---|---|
+| Set or clear a breakpoint (one with a condition) | Space d b (Space d B) | `:DapToggleBreakpoint` |
+| Start, or go on to the next breakpoint | Space d c | `:DapContinue` |
+| Step over, into, out | Space d O, Space d i, Space d o | `:DapStepOver`, `:DapStepInto`, `:DapStepOut` |
+| Run to the cursor, run the last session again | Space d C, Space d l | |
+| Pause, stop | Space d P, Space d t | `:DapTerminate` |
+| Show or hide the debugger's panels | Space d u | |
+| See a value under the cursor | Space d e | |
+| Debug the Python test method or class under the cursor | Space d P t, Space d P c | |
+
+- **Starting** asks which setup to use. For Python, "Launch file" runs the file you're in, with debugpy. For C and C++ it runs a program through codelldb, built with debug information (`-g`, or CMake's Debug build).
+- **While stopped:** the panels show variables, the call stack and breakpoints, and values show beside the code.
+- **The `:Dap` commands** exist once the debugger has loaded, which any Space d key does.
+
+## CMake
+
+| To | Command |
+|---|---|
+| Configure the project (writes `compile_commands.json`, which clangd reads) | `:CMakeGenerate` |
+| Build, run, debug a target | `:CMakeBuild`, `:CMakeRun`, `:CMakeDebug` |
+| Pick the build type (Debug, Release) | `:CMakeSelectBuildType` |
+
+The commands exist in a folder with a `CMakeLists.txt`. `CMakeLists.txt` files get completion and checks (neocmakelsp, cmakelint) and are formatted with cmakelang.
+
 ## Tasks
 
 The `TODO.md` lists in a sidebar left of the editor, from todo-app, where its install linked them (Install, step 6).
