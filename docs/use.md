@@ -63,6 +63,20 @@ Each Herdr tab has its own NeoVim. Closing its pane or the tab ends it, so save 
 
 The commands exist in a folder with a `CMakeLists.txt`. `CMakeLists.txt` files get completion and checks (neocmakelsp, cmakelint) and are formatted with cmakelang.
 
+## LaTeX
+
+vimtex and texlab, from LazyVim's TeX extra; the TeX itself is the system's TeX Live and latexmk.
+
+| To | Keys | Command |
+|---|---|---|
+| Compile with latexmk, and again on every save; again stops it | `\ll` | `:VimtexCompile` |
+| See the PDF | `\lv` | In a Herdr terminal, Herdr's PDF pane beside NeoVim, redrawn on every rebuild: `herdr-app do pane.split '{"direction":"right","mod":"pdf","props":{"file":"/path/to/file.pdf"}}'`. Elsewhere, vimtex's viewer: `:VimtexView` |
+| See the errors and warnings | `\le` | `:VimtexErrors` |
+| Delete the build files | `\lc` | `:VimtexClean` |
+| See the outline | `\lt` | `:VimtexTocToggle` |
+
+texlab completes commands, labels and citations, flags errors as you type, and `gd` on a `\ref` goes to its `\label`. Jumping from a line to its place in the PDF (SyncTeX) doesn't work with Herdr's PDF pane yet.
+
 ## Tasks
 
 The `TODO.md` lists in a sidebar left of the editor, from todo-app, where its install linked them (Install, step 6).
