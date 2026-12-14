@@ -2,6 +2,8 @@
 
 Space is the leader key: pressed alone, it lists what follows (Space s k searches every key).
 
+Scrolling isn't animated, since the Herdr app's terminal lags on animation; Space u S turns it on until NeoVim restarts.
+
 ## Files in Herdr
 
 | To | Do | Command |
