@@ -33,7 +33,7 @@ Each Herdr tab has its own NeoVim. Closing its pane or the tab ends it, so save 
 | Switch between a C++ source and its header | Space c h | `:LspClangdSwitchSourceHeader` |
 | Pick Python's virtual environment | Space c v | `:VenvSelect` |
 
-- **C++** needs a `compile_commands.json` at the project root to know the build flags. CMake writes one with `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON`.
+- **C++** needs a `compile_commands.json` at the project root to know the build flags. CMake writes one with `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` (or `:CMakeGenerate`), and PlatformIO with `pio run -t compiledb`.
 - **Python:** basedpyright checks types (its "standard" mode), Ruff lints and formats.
 
 ## Debugging (Python, C and C++)
