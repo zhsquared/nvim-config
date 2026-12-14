@@ -33,3 +33,16 @@ Each Herdr tab has its own NeoVim. Closing its pane or the tab ends it, so save 
 
 - **C++** needs a `compile_commands.json` at the project root to know the build flags. CMake writes one with `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON`.
 - **Python:** basedpyright checks types (its "standard" mode), Ruff lints and formats.
+
+## Tasks
+
+The `TODO.md` lists in a sidebar left of the editor, from todo-app, where its install linked them (Install, step 6).
+
+| To | Key | Command |
+|---|---|---|
+| Open the Tasks view for NeoVim's folder, or close it | Space T (Shift+T) | `:lua require("todo").toggle()` |
+| Open it for a folder | | `:TodoTasks <folder>` |
+| Open a folder, or a task's `TODO.md` at its line | Enter or a double-click | |
+| The sorted list, every list, completed tasks | `v`, `a`, `h` | |
+| Filter, preview the file, read the lists again, close | `/`, `P`, `R`, `q` | |
+
