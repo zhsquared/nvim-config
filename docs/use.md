@@ -63,6 +63,30 @@ Each Herdr tab has its own NeoVim. Closing its pane or the tab ends it, so save 
 
 The commands exist in a folder with a `CMakeLists.txt`. `CMakeLists.txt` files get completion and checks (neocmakelsp, cmakelint) and are formatted with cmakelang.
 
+## LaTeX
+
+vimtex and texlab, from LazyVim's TeX extra; the TeX itself is the system's TeX Live and latexmk.
+
+| To | Keys | Command |
+|---|---|---|
+| Compile with latexmk, and again on every save; again stops it | `\ll` | `:VimtexCompile` |
+| See the PDF | `\lv` | In a Herdr terminal, Herdr's PDF pane beside NeoVim, redrawn on every rebuild: `herdr-app do pane.split '{"direction":"right","mod":"pdf","props":{"file":"/path/to/file.pdf"}}'`. Elsewhere, vimtex's viewer: `:VimtexView` |
+| See the errors and warnings | `\le` | `:VimtexErrors` |
+| Delete the build files | `\lc` | `:VimtexClean` |
+| See the outline | `\lt` | `:VimtexTocToggle` |
+
+texlab completes commands, labels and citations, flags errors as you type, and `gd` on a `\ref` goes to its `\label`. Jumping from a line to its place in the PDF (SyncTeX) doesn't work with Herdr's PDF pane yet.
+
+## Markdown
+
+LazyVim's Markdown extra, without the parts that would change notes or nag about their style:
+
+- **render-markdown** draws headings, lists, tables and code blocks in the editor; the line under the cursor shows its plain text. `Space u m` (`:RenderMarkdown toggle`) turns it off and on.
+- **marksman** follows a link that names a folder (`../TODO.md`, `Herdr%20PDF/Herdr%20PDF.md`) with `gd`, and flags links to files that don't exist. The folder holding a `.marksman.toml` is the top of one set of notes (for Consciousness, its root), and it skips the folders named in an `.hgignore` beside it.
+- **A bare link** to a file beside the note, `[CONTEXT.md](CONTEXT.md)`, is one that marksman matches by name across all notes, so its "ambiguous" warning is hidden. `gf` on it (`:edit %:h/CONTEXT.md`) opens the file beside the note.
+- **Link paths** complete relative to the note once you type `./` or `../` inside `](…)`. marksman's own completions are off: they insert paths from the top folder (`/004.Blueprint/…`).
+- **Left out:** formatting on save (a note saves exactly as typed), markdownlint's style warnings, and the browser preview; Herdr's Preview on a right-click in Files shows the rendered note.
+
 ## Tasks
 
 The `TODO.md` lists in a sidebar left of the editor, from todo-app, where its install linked them (Install, step 6).
